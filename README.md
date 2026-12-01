@@ -1,24 +1,26 @@
-## Olá, eu sou o Matheus Abreu. <br/>
-### Seja bem-vindo ao meu perfil.
+### Matheus Abreu
 
-- 🌱 Atualmente estou estudando Python e SQL
+Analista de Dados no time de **Revenue Control** da TIM Brasil, no Rio de Janeiro.
+Atuo em engenharia e gestão de banco de dados, automação de processos e previsão de receita.
 
-<div align="center">
-  <a href="https://github.com/MatheusMosry">
-  <img height="180em" width="500em" src="https://github-readme-stats.vercel.app/api?username=MatheusMosry&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" width="500em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusMosry&layout=compact&langs_count=7&theme=dark"/>
-</div>
+- Responsável técnico pela base de dados do portfólio Pós-Pago (Controle, Corporativo e Ultrafibra).
+- Conduzi a migração de processos analíticos do SAS Enterprise Guide para o Google Cloud, com redução
+  de cerca de **90%** no tempo de processamento diário, e de rotinas do SQL Server para o BigQuery.
+- Responsável pelo cálculo de prévias de receita de Roaming Internacional e Ajustes de Receita.
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Matheus-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Matheus-MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Matheus-R" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg">
-</div>
+**Portfólio e currículo:** [matheusmosry.github.io](https://matheusmosry.github.io) ·
+**LinkedIn:** [linkedin.com/in/matheusmosry](https://www.linkedin.com/in/matheusmosry) ·
+**E-mail:** [matheusmosry@gmail.com](mailto:matheusmosry@gmail.com)
 
-##
-  
-<div> 
-  <a href="https://www.instagram.com/matheus.mosry/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:matheusmosry@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/matheusmosry/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+#### Projetos em construção
+
+Projetos independentes, com código e dados públicos, sobre os mesmos temas do meu trabalho:
+
+- **Prévia de receita mensal com backtesting:** estimativa diária do fechamento do mês, com avaliação dia a dia.
+- **Pipeline de dados com Airflow e dbt:** ingestão, modelo dimensional e testes de qualidade.
+- **Consultas em linguagem natural sobre data warehouse:** perguntas em português convertidas em SQL, com avaliação de acurácia.
+
+#### Ferramentas
+
+SQL · BigQuery · Google Cloud Platform · SQL Server · PostgreSQL · Python · Airflow · dbt ·
+Pentaho · KNIME · Shell Script · Linux · Power BI
